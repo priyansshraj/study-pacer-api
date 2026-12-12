@@ -1,4 +1,4 @@
-venv/
+.venv/
+*.kate-swp
 __pycache__/
-*.db
-.env
+*.pyc
